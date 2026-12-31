@@ -1,0 +1,17 @@
+{
+ "slug": "quartz-watch-32768",
+ "title": "Why Your Watch Counts to 32,768",
+ "description": "Inside a quartz watch is a tiny quartz crystal shaped like a tuning fork. Quartz is piezoelectric: squeeze it and it makes electricity, give it electricity and it bends. So the battery keeps it vibrating at the same rate, 32,768 times a second. That number is 2 doubled 15 times, so a tiny chip halves it 15 times and gets exactly 1 pulse per second, which steps the second hand. A slower crystal would have to be much bigger. NIST says even inexpensive quartz watches are usually accurate to within half a second a day.\n\nSources:\n- NIST, quartz watch accuracy and the 32,768 Hz standard: https://tf.boulder.nist.gov/general/pdf/2534.pdf\n- Jauch, why tuning fork crystals run at 32.768 kHz: https://jauch.com/blog/en/?p=719\n- Explain That Stuff, quartz watches and clocks: https://www.explainthatstuff.com/quartzclockwatch.html\n- Smithsonian, the first quartz wristwatch (Seiko Astron, 1969): https://si.edu/object/seiko-quartz-wristwatch:nmah_1204788\n\n#Shorts #watches #physics #science #didyouknow",
+ "tags": [
+  "quartz watch",
+  "32768 Hz",
+  "how watches work",
+  "piezoelectric",
+  "tuning fork crystal",
+  "physics",
+  "science shorts"
+ ],
+ "category_id": "27",
+ "made_for_kids": false,
+ "privacy": "public"
+}
