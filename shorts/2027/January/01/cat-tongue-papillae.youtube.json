@@ -4,6 +4,7 @@
  "metricool_post_id": 497836059,
  "scheduled_for": "2027-01-01T09:18:00-07:00",
  "privacy": "public",
- "url": null,
- "note": "Posted through Metricool while the YouTube secrets were not set; this file stops the GitHub workflow from uploading it again."
+ "url": "https://www.youtube.com/shorts/CCKBNoVo9RY",
+ "note": "Posted through Metricool while the YouTube secrets were not set; this file stops the GitHub workflow from uploading it again.",
+ "video_id": "CCKBNoVo9RY"
 }
